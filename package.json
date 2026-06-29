@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "fs-extra": "^11.3.4",
+    "sharp": "^0.34.5"
+  }
+}
